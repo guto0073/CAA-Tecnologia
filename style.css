@@ -11,3 +11,6 @@
 .bio-photo img {width:100%;height:auto;display:block;border-radius:18px;background:#f6f9fd;}
 .bio-photo figcaption {font-size:.84rem;color:#5d7087;margin-top:8px;}
 @media(max-width:700px){.author-photo{height:300px}.bio-photo{float:none;width:min(100%,360px);margin:0 auto 26px}}
+
+/* Oferta comercial: contraste e navegação móvel */
+.detail-hero .purchase-note{background:#102e50;color:#fff;border-color:#55e4fb}.detail-hero h2{font-size:clamp(23px,3vw,34px);max-width:850px}.faq summary:focus-visible{outline:3px solid #087de1;outline-offset:4px}.mobile-buy{display:none}@media(max-width:760px){.detail-hero{padding:40px 0}.detail-hero .actions .btn{width:100%}.detail-hero h1{overflow-wrap:anywhere}.panel{padding:20px}.mobile-buy{display:block;position:sticky;bottom:0;z-index:6;background:#071d3d;padding:10px 4% calc(10px + env(safe-area-inset-bottom,0px));box-shadow:0 -4px 16px #071d3d33}.mobile-buy .btn{width:100%}}
