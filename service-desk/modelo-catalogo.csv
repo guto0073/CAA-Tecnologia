@@ -1,0 +1,4 @@
+﻿ID;Serviço;Categoria;Descrição;Solicitante;Aprovação;Prioridade;Prazo ilustrativo em horas úteis;Responsável;Critério de conclusão
+SD001;Criação de acesso;Acessos;Criar acesso conforme perfil aprovado;Gestor;Dono do sistema;Normal;8;Service Desk N2;Acesso validado pelo solicitante
+SD002;Redefinição de senha;Acessos;Restabelecer acesso após validação de identidade;Usuário;Não aplicável;Normal;2;Service Desk N1;Usuário confirma acesso
+SD003;Falha de impressão;Equipamentos;Diagnosticar falha e restaurar impressão;Usuário;Não aplicável;Normal;8;Field Service;Impressão de teste concluída
